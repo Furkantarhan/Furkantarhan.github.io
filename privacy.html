@@ -20,7 +20,7 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid #d9dde2;font-size:.
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p class="sub">Simeal Apps &middot; Last updated 30 November 2026</p>
+<p class="sub">Simeal Apps &middot; Last updated 8 December 2026</p>
 
 <p>This policy covers the following Android applications published by Simeal Apps:</p>
 <ul>
@@ -64,11 +64,11 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid #d9dde2;font-size:.
 </ul>
 
 <div class="box">
-  <strong>Summary:</strong> None of these apps ask you to create an account or collect personal information directly from you. Your entries, saved numbers, scores, settings and game progress stay on your device. Internet access is used only to load ads, diagnostics and publicly published reference data from these public sources: New York State Open Data (data.ny.gov) in <em>Lotto Results &amp; Ticket Checker</em>, <em>World Lotto Ticket Book</em> and <em>NY Lotto Results &amp; Checker</em>; OpenLigaDB (api.openligadb.de) in <em>Liga Table &amp; Results</em>; Squiggle (api.squiggle.com.au) in <em>Footy Ladder &amp; Scores</em>; the U.S. National Highway Traffic Safety Administration (vpic.nhtsa.dot.gov, api.nhtsa.gov) in <em>Car Recall Check by VIN</em>; and the U.S. Food and Drug Administration (api.fda.gov) in <em>Food Recall Alerts USA</em>; the U.S. Geological Survey public earthquake feeds (earthquake.usgs.gov) in <em>Quake Alerts</em>; and publicly available basketball scoreboard web feeds (site.api.espn.com) in <em>Hoops Live</em>. When such data is loaded, that server receives your device&rsquo;s IP address as part of a normal web request; the only other information sent is what the lookup needs (for example a vehicle&rsquo;s make, model and year, or a VIN when you look one up). Ticket numbers, saved vehicles and product lists you enter stay on your device.
+  <strong>Summary:</strong> None of these apps ask you to create an account or collect your name or contact details. The one feature that uploads content you choose is the optional AI 3D mode of <em>STL Maker</em> (see <a href="#stl-ai">STL Maker: AI 3D</a>). Your entries, saved numbers, scores, settings and game progress stay on your device. Internet access is used only to load ads, diagnostics and publicly published reference data from these public sources: New York State Open Data (data.ny.gov) in <em>Lotto Results &amp; Ticket Checker</em>, <em>World Lotto Ticket Book</em> and <em>NY Lotto Results &amp; Checker</em>; OpenLigaDB (api.openligadb.de) in <em>Liga Table &amp; Results</em>; Squiggle (api.squiggle.com.au) in <em>Footy Ladder &amp; Scores</em>; the U.S. National Highway Traffic Safety Administration (vpic.nhtsa.dot.gov, api.nhtsa.gov) in <em>Car Recall Check by VIN</em>; and the U.S. Food and Drug Administration (api.fda.gov) in <em>Food Recall Alerts USA</em>; the U.S. Geological Survey public earthquake feeds (earthquake.usgs.gov) in <em>Quake Alerts</em>; and publicly available basketball scoreboard web feeds (site.api.espn.com) in <em>Hoops Live</em>. When such data is loaded, that server receives your device&rsquo;s IP address as part of a normal web request; the only other information sent is what the lookup needs (for example a vehicle&rsquo;s make, model and year, or a VIN when you look one up). Ticket numbers, saved vehicles and product lists you enter stay on your device.
 </div>
 
 <h2>1. Data we collect</h2>
-<p>None directly. These apps never ask for your name, email address, phone number, payment details or any other personally identifying information. Your records, saved ticket numbers, scores, settings and progress are stored locally in your device storage. We cannot access that data.</p>
+<p>None directly, except for the optional <a href="#stl-ai">AI 3D mode in STL Maker</a>. These apps never ask for your name, email address, phone number, payment details or any other personally identifying information. Your records, saved ticket numbers, scores, settings and progress are stored locally in your device storage. We cannot access that data.</p>
 
 <h2>2. Where your data lives</h2>
 <ul>
@@ -104,11 +104,25 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid #d9dde2;font-size:.
 
 <p><em>Quake Alerts: Quakes Near Me</em> is an independent app, not affiliated with or endorsed by the U.S. Geological Survey (USGS) or any government agency, and it is not an early-warning system. Earthquake data comes from USGS public domain feeds and is shown after it has been reported. <em>Hoops Live: Pro Basketball</em> is an independent scores app, not affiliated with or endorsed by the NBA, any league or any team; it contains no betting or odds, and scores are shown as published by the web feed above.</p>
 
+<h2 id="stl-ai">6c. STL Maker: AI 3D (optional)</h2>
+<p><strong>On-device modes.</strong> Relief, lithophane, carve, stamp, name plate, keychain and cookie cutter are created entirely on your device. Images you use with these modes are never uploaded.</p>
+<p><strong>AI 3D.</strong> When the app opens, it asks our server whether AI 3D is available and sends a random installation ID created by the app; if you own a paid plan, its Google Play purchase token is sent too. Your image is sent only when you start an AI 3D model, after you agree in the app:</p>
+<ul>
+  <li>The image you choose (resized to at most 1024 px, JPEG) is sent over HTTPS to our server (digitar.cloud, hosted in the European Union) and to our 3D generation provider <strong>fal.ai</strong> (Features &amp; Labels, Inc., USA) to create the model. fal.ai processes it under <a href="https://fal.ai/legal/privacy-policy">its own privacy policy</a>.</li>
+  <li>Our server deletes the image as soon as processing ends (success, failure or time-out; at the latest within 30 minutes).</li>
+  <li>The finished 3D model (STL) is kept on our server for 24 hours so the app can download it, then deleted. The copy you save stays on your device.</li>
+  <li>To manage your free gift and credits, our server stores a random installation ID created by the app (not linked to your name, email, Google account or advertising ID), your credit balance and a record of your jobs (time, quality, status; no image).</li>
+  <li>Your IP address is stored with each job for 30 days to prevent abuse of the free gift and to limit request rates, then erased.</li>
+  <li>If you buy credits, the Google Play purchase token is checked with Google so that credits are added once; we keep the token to prevent double use. We never receive your payment details.</li>
+  <li>If you use &ldquo;Report this model&rdquo;, we store the job ID, your installation ID, the reason you chose and the time.</li>
+</ul>
+<p><strong>Deletion.</strong> To delete the data linked to your installation ID (credit balance, job records, reports), email <a href="mailto:info@digitar.cloud">info@digitar.cloud</a> with the approximate date and time of your AI 3D jobs. Deleting this data also removes any unused credits.</p>
+
 <h2>7. Children</h2>
 <p>These applications are intended for general/adult audiences aged 18 and over and are not directed to children under 13. We do not knowingly collect personal information from children.</p>
 
 <h2>8. Your rights &amp; data deletion</h2>
-<p>Because we do not create user accounts and our own servers hold only anonymous statistics that cannot be linked to you, there is no server-side profile for us to look up or delete. You can erase all local app data at any time from inside the app or by uninstalling it, and you can reset your Advertising ID in Android settings. For enquiries regarding data processed by Google AdMob, please refer to Google&rsquo;s privacy controls.</p>
+<p>Because we do not create user accounts and our own servers hold only anonymous statistics that cannot be linked to you, there is no server-side profile for us to look up or delete (the exception is the optional <a href="#stl-ai">STL Maker AI 3D</a> feature, described above with how to request deletion). You can erase all local app data at any time from inside the app or by uninstalling it, and you can reset your Advertising ID in Android settings. For enquiries regarding data processed by Google AdMob, please refer to Google&rsquo;s privacy controls.</p>
 
 <h2>9. Changes</h2>
 <p>If we update this policy, we will revise the &ldquo;Last updated&rdquo; date at the top of this page.</p>
