@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digitar Studios — Google Ads Yatırım &amp; Gelir Raporu (08.12.2026)</title>
+<style>
+:root{
+  --bg:#090a0d;--card:#12141a;--card2:#181b23;--line:rgba(255,255,255,.10);
+  --ink:#f2efe6;--ink2:#b4b0a3;--mute:#7e7b71;--lime:#c6f24e;--cyan:#5ee7ff;--amber:#fbbf24;--red:#fb7185;--green:#4ade80;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding:28px 16px 72px}
+.wrap{max-width:1080px;margin:0 auto}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;padding-bottom:24px;border-bottom:1px solid var(--line);margin-bottom:28px}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(198,242,78,.12);border:1px solid rgba(198,242,78,.4);color:var(--lime);font:700 11px ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;padding:5px 12px;border-radius:99px;margin-bottom:10px}
+h1{font-size:clamp(26px,4vw,40px);letter-spacing:-.03em;line-height:1.1}
+.sub{color:var(--ink2);font-size:15px;margin-top:6px;max-width:640px}
+.meta-box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:13px;color:var(--ink2)}
+.meta-box b{color:var(--lime)}
+h2{font-size:21px;letter-spacing:-.02em;margin:34px 0 14px;display:flex;align-items:center;gap:10px}
+h2 .num{background:rgba(198,242,78,.15);color:var(--lime);font:700 12px ui-monospace,Menlo,monospace;padding:3px 9px;border-radius:99px}
+.grid{display:grid;gap:16px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.kpi-val{font-size:28px;font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums;margin:4px 0}
+.kpi-lbl{font-size:12.5px;color:var(--ink2)}
+.kpi-sub{font-size:12px;color:var(--mute);margin-top:4px}
+.lime{color:var(--lime)}.cyan{color:var(--cyan)}.amber{color:var(--amber)}.red{color:var(--red)}.green{color:var(--green)}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{text-align:left;padding:10px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--mute);font-size:11.5px;text-transform:uppercase;letter-spacing:.06em}
+td.r,th.r{text-align:right;font-variant-numeric:tabular-nums}
+.pill{display:inline-block;padding:2px 9px;border-radius:99px;font-size:11px;font-weight:700}
+.pill-g{background:rgba(74,222,128,.14);color:var(--green);border:1px solid rgba(74,222,128,.35)}
+.pill-r{background:rgba(251,113,133,.14);color:var(--red);border:1px solid rgba(251,113,133,.35)}
+.pill-c{background:rgba(94,231,255,.14);color:var(--cyan);border:1px solid rgba(94,231,255,.35)}
+.sim-box{background:linear-gradient(145deg,#141720,#0f1118);border:1px solid rgba(198,242,78,.28);border-radius:20px;padding:22px}
+.sim-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-bottom:16px}
+.sim-btns{display:flex;flex-wrap:wrap;gap:8px}
+.sbtn{background:var(--card2);border:1px solid var(--line);color:var(--ink2);padding:8px 14px;border-radius:99px;font-size:13px;font-weight:600;cursor:pointer;transition:.18s}
+.sbtn.active,.sbtn:hover{background:var(--lime);color:#090a0d;border-color:var(--lime)}
+input[type=range]{width:100%;accent-color:var(--lime);cursor:pointer;margin:8px 0 18px}
+.scen-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:12px}
+.scen{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:14px;padding:15px}
+.scen.best{border-color:rgba(198,242,78,.45);background:rgba(198,242,78,.05)}
+.scen h4{font-size:14px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center}
+.scen ul{list-style:none;font-size:13px;color:var(--ink2)}
+.scen li{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px dashed rgba(255,255,255,.07)}
+.scen li:last-child{border:0;padding-top:8px;font-weight:700;color:var(--ink)}
+.note{font-size:12.5px;color:var(--mute);margin-top:12px;line-height:1.5}
+.preview-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.ptab{background:var(--card);border:1px solid var(--line);color:var(--ink2);padding:9px 16px;border-radius:99px;font-size:13.5px;font-weight:600;cursor:pointer}
+.ptab.active{background:var(--ink);color:#090a0d;border-color:var(--ink)}
+.ad-stage{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px;align-items:start}
+.gp-card{background:#fff;color:#1f1f1f;border-radius:18px;padding:16px;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.gp-label{font-size:11px;font-weight:700;color:#444746;margin-bottom:10px;display:flex;justify-content:space-between}
+.gp-row{display:flex;gap:12px;align-items:center}
+.gp-row img{width:58px;height:58px;border-radius:14px;box-shadow:0 2px 8px rgba(0,0,0,.15);flex:none}
+.gp-title{font-size:15.5px;font-weight:600;color:#1f1f1f;line-height:1.25}
+.gp-dev{font-size:12px;color:#5f6368;margin-top:2px}
+.gp-desc{font-size:13px;color:#444746;margin:10px 0 12px;line-height:1.4}
+.gp-shots{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:12px}
+.gp-shots img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:8px;background:#eceff1}
+.gp-btn{display:block;width:100%;text-align:center;background:#01875f;color:#fff;font-weight:600;font-size:13.5px;padding:9px;border-radius:8px;text-decoration:none}
+.phone-frame{width:270px;margin:0 auto;background:#050608;border:4px solid #39404d;border-radius:34px;padding:10px;box-shadow:0 24px 54px rgba(0,0,0,.65)}
+.phone-notch{width:76px;height:14px;background:#050608;border-radius:99px;margin:0 auto 8px}
+.phone-screen{position:relative;border-radius:22px;overflow:hidden;background:#0e1118;aspect-ratio:9/17.5;display:flex;flex-direction:column}
+.phone-top{position:absolute;top:10px;left:10px;right:10px;display:flex;justify-content:space-between;z-index:3}
+.ad-tag{background:rgba(0,0,0,.72);color:#fbbf24;font-size:10px;font-weight:700;padding:3px 8px;border-radius:6px}
+.ad-x{background:rgba(0,0,0,.72);color:#fff;font-size:10px;padding:3px 8px;border-radius:6px}
+.phone-hero{flex:1;position:relative;overflow:hidden}
+.phone-hero img{width:100%;height:100%;object-fit:cover}
+.phone-cta{background:linear-gradient(180deg,rgba(10,12,18,.92),#0a0c12);padding:12px;border-top:1px solid rgba(255,255,255,.1)}
+.phone-cta-top{display:flex;gap:10px;align-items:center;margin-bottom:9px}
+.phone-cta-top img{width:40px;height:40px;border-radius:10px}
+.phone-cta-top b{font-size:13px;display:block;line-height:1.2}
+.phone-cta-top span{font-size:11px;color:var(--ink2)}
+.phone-cta-btn{display:block;width:100%;background:var(--lime);color:#090a0d;text-align:center;font-weight:700;font-size:13px;padding:8px;border-radius:99px;text-decoration:none}
+.playable-box{background:#0b0d14;border:1px solid rgba(198,242,78,.35);border-radius:18px;padding:16px;text-align:center}
+.slime-canvas{width:100%;height:210px;border-radius:14px;background:radial-gradient(circle at 50% 45%,#2d1b69,#0d1020);position:relative;overflow:hidden;cursor:pointer;user-select:none;margin:10px 0}
+.slime-blob{position:absolute;left:50%;top:50%;width:128px;height:128px;transform:translate(-50%,-50%);border-radius:46% 54% 52% 48%/48% 45% 55% 52%;background:radial-gradient(circle at 35% 30%,#a5f3fc,#38bdf8 48%,#7c3aed 100%);box-shadow:inset 0 -10px 22px rgba(0,0,0,.28),0 14px 36px rgba(56,189,248,.4);transition:transform .14s cubic-bezier(.22,1.6,.36,1),border-radius .2s}
+.pop-txt{position:absolute;font-weight:800;font-size:14px;color:#c6f24e;pointer-events:none;animation:popUp .7s forwards}
+@keyframes popUp{0%{opacity:1;transform:translateY(0) scale(.9)}100%{opacity:0;transform:translateY(-38px) scale(1.25)}}
+.why-list{list-style:none;display:grid;gap:10px;font-size:14px;color:var(--ink2)}
+.why-list li{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:12px;padding:11px 14px}
+.why-list b{color:var(--ink)}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--mute);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <div class="badge">Digitar Studios · Büyüme &amp; Reklam Raporu</div>
+      <h1>Google Ads Yatırım &amp; Gelir Planı</h1>
+      <p class="sub">Sinan &amp; Furkan için 1 haftalık (08–15 Aralık 2026) aktif kampanya özeti, gerçek AdMob verileri, bütçe-gelir simülatörü ve canlı reklam önizlemeleri.</p>
+    </div>
+    <div class="meta-box">
+      Tarih: <b>08.12.2026</b><br>
+      Aktif 1 Haftalık Bütçe: <b>₺2.275</b> (₺325/gün)<br>
+      Planlanan 2. Etap: <b>+₺5.000</b> (kazanana)
+    </div>
+  </header>
+  <h2><span class="num">01</span> Neden Eski Kampanyaları Durdurup Bu 3 Uygulamaya Geçtik?</h2>
+  <div class="grid g3">
+    <div class="card"><div class="kpi-lbl">Eski Durum (Durduruldu)</div><div class="kpi-val red">₺706 → ₺12,4</div><div class="kpi-sub">Rescue Dog ve Neon Block'ta günde ₺400 harcanıyordu; indirmelerin çoğu Hindistan/Bangladeş (eCPM ₺30–55) olduğu için geri dönüş çok düşüktü. <b>İkisi de duraklatıldı.</b></div></div>
+    <div class="card"><div class="kpi-lbl">Ülke Farkı (Gerçek 30g Veri)</div><div class="kpi-val lime">ABD = %86 Gelir</div><div class="kpi-sub">Son 30 günde ABD ortalama eCPM <b>₺877</b> (Slime Pop ABD <b>₺1.227</b>, Car Recall ABD <b>₺1.766</b>). Ucuz ülkelerin <b>15–25 katı</b> gelir bırakıyor.</div></div>
+    <div class="card"><div class="kpi-lbl">Yeni Gelir Motoru: Abonelik + Kalıcı</div><div class="kpi-val cyan">$2.99 – $19.99</div><div class="kpi-sub">Artık yalnız reklama değil, <b>haftalık ($2.99), aylık ($4.99) ve kalıcı ($19.99)</b> reklamsız satışlara da oynuyoruz. Tek bir $19.99 satış ≈ <b>₺700+</b> nakit demek!</div></div>
+  </div>
+  <h2><span class="num">02</span> Şu An Yayında Olan 1 Haftalık Kampanya Planı (08–15 Aralık)</h2>
+  <div class="card" style="overflow-x:auto">
+    <table><thead><tr><th>Kampanya</th><th>Durum</th><th>Hedef Ülkeler</th><th class="r">Günlük</th><th class="r">7 Gün Toplam</th><th>Neden Seçildi?</th></tr></thead>
+    <tbody>
+      <tr><td><b>Slime Pop: Squishy ASMR</b></td><td><span class="pill pill-g">Etkin</span></td><td>ABD, İngiltere, Kanada, Avustralya</td><td class="r"><b>₺130</b></td><td class="r"><b>₺910</b></td><td>ABD eCPM ₺1.227, ASMR yüksek tık oranı, sıfır politika riski</td></tr>
+      <tr><td><b>World Lotto Ticket Book</b></td><td><span class="pill pill-g">Etkin</span></td><td>ABD, İngiltere, Almanya, Kanada, Avustralya</td><td class="r"><b>₺110</b></td><td class="r"><b>₺770</b></td><td>Yılbaşı çekiliş dönemi, günlük düzenli kullanım + yarın IAP açılıyor</td></tr>
+      <tr><td><b>Car Recall Check by VIN</b></td><td><span class="pill pill-g">Etkin</span></td><td>Yalnız ABD</td><td class="r"><b>₺85</b></td><td class="r"><b>₺595</b></td><td>ABD'de ₺1.766 eCPM + bugün $2.99/$4.99/$19.99 abonelikler açıldı</td></tr>
+      <tr><td style="color:var(--mute)">Rescue Dog &amp; Neon Block &amp; Ticket Book TR</td><td><span class="pill pill-r">Duraklatıldı</span></td><td style="color:var(--mute)">—</td><td class="r" style="color:var(--mute)">₺0</td><td class="r" style="color:var(--mute)">₺0</td><td style="color:var(--mute)">Bütçe koruması için durduruldu</td></tr>
+    </tbody></table>
+  </div>
+  <h2><span class="num">03</span> "Ne Kadar Reklam Verirsek Ne Olur?" — Bütçe &amp; Gelir Simülatörü</h2>
+  <div class="sim-box">
+    <div class="sim-top">
+      <div><div style="font-size:13px;color:var(--ink2)">Test etmek istediğin toplam reklam bütçesi (Tier-1: ABD / UK / CA / AU / DE)</div><div style="font-size:32px;font-weight:800;color:var(--lime)" id="budgetLabel">₺2.300</div></div>
+      <div class="sim-btns"><button class="sbtn active" data-b="2300">1. Etap (₺2.300)</button><button class="sbtn" data-b="5000">2. Etap (₺5.000)</button><button class="sbtn" data-b="8000">Toplam Plan (₺8.000)</button><button class="sbtn" data-b="15000">Büyüme (₺15.000)</button></div>
+    </div>
+    <input type="range" id="budgetRange" min="1000" max="20000" step="250" value="2300">
+    <div class="scen-grid" id="scenGrid"></div>
+    <p class="note">* <b>Gerçekçi varsayımlar (Tier-1):</b> Kötümser CPI ₺45; Gerçekçi CPI ₺30 + %2,5 IAP + %25 organik bonus; İyimser CPI ₺20 + %4,5 IAP + %40 organik bonus. <b>Garanti değil, karar rehberidir; 3. günde gerçek veriye göre kazanana yüklenilir.</b></p>
+  </div>
+  <h2><span class="num">04</span> Reklamlarımız Kullanıcılara Nasıl Gözüküyor? (Canlı Önizleme)</h2>
+  <div class="preview-tabs"><button class="ptab active" data-app="slime">Slime Pop: Squishy ASMR</button><button class="ptab" data-app="lotto">World Lotto Ticket Book</button><button class="ptab" data-app="car">Car Recall Check by VIN</button></div>
+  <div class="ad-stage" id="adStage"></div>
+  <h2><span class="num">05</span> Sinan'la Birlikte İzleyeceğimiz 4 Altın Kural</h2>
+  <ul class="why-list">
+    <li><b>1. İlk 3 Gün (08–11 Aralık) Sabır:</b> Google Ads şu an <i>"Öğreniyor"</i> aşamasında. İlk 72 saatte algoritma hangi kullanıcıların uygulamayı indirdiğini öğrenir; hemen kurcalamıyoruz.</li>
+    <li><b>2. 11 Aralık Kontrolü:</b> Hangi kampanya ₺25–35 altında kurulum getiriyorsa ve <code>stats.digitar.cloud</code> tarafında günlük gösterim + satın alma üretiyorsa kazanan odur. Geride kalanı duraklatıp bütçesini kazanana kaydırırız.</li>
+    <li><b>3. Yarın (09.12) World Lotto Ürünleri &amp; 10.12 Florida v4:</b> Yarın World Lotto'nun <code>$2.99 / $4.99 / $19.99</code> ürünleri açılıyor. 10 Aralık'ta ise gelirin %80'ini getiren Florida v4 yayına çıkıyor — 2. etap ₺5.000 bütçeyi bu sonuçlara göre en kârlı 2 uygulamaya abanacağız.</li>
+    <li><b>4. HTML5 Etkileşimli Oyun Reklamı (Slime Pop):</b> Hazırladığımız <code>slime-pop-playable.zip</code> (11.8 KB) eklendiğinde kullanıcı reklamın içinde slime patlatıp doğrudan Play'e geçebilir — bu genelde kurulum maliyetini %20–35 düşürür.</li>
+  </ul>
+  <footer><span>Digitar Studios · Google Ads &amp; AdMob Strateji Sunumu</span><span>Kaynak: stats.digitar.cloud (08.11–08.12.2026 gerçek verisi) · Gizli/ödeme bilgisi içermez</span></footer>
+</div>
+<script>
+const fmt=n=>'₺'+Math.round(n).toLocaleString('tr-TR'),fmtN=n=>Math.round(n).toLocaleString('tr-TR');
+const range=document.getElementById('budgetRange'),label=document.getElementById('budgetLabel'),scenGrid=document.getElementById('scenGrid'),sbtns=[...document.querySelectorAll('.sbtn')];
+function renderSim(B){
+  label.textContent=fmt(B);
+  const scenarios=[
+    {name:'Temkinli / Kötümser',tag:'Öğrenme Dönemi',cls:'',cpi:45,adPerUser:14,iapRate:.008,iapAvg:220,orgMult:.10},
+    {name:'Gerçekçi Hedef',tag:'Önerilen Baz',cls:'best',cpi:30,adPerUser:20,iapRate:.025,iapAvg:260,orgMult:.25},
+    {name:'İyimser / Kazanan Ölçek',tag:'IAP + Organik Etki',cls:'',cpi:20,adPerUser:26,iapRate:.045,iapAvg:300,orgMult:.40}
+  ];
+  scenGrid.innerHTML=scenarios.map(s=>{
+    const paid=B/s.cpi,org=paid*s.orgMult,tot=paid+org,adRev=tot*s.adPerUser,iapCnt=tot*s.iapRate,iapRev=iapCnt*s.iapAvg,totRev=adRev+iapRev,roi=((totRev-B)/B)*100,rc=roi>=0?'green':'amber';
+    return `<div class="scen ${s.cls}"><h4><span>${s.name}</span><span class="pill ${s.cls?'pill-g':'pill-c'}">${s.tag}</span></h4><ul><li><span>Ücretli İndirme (CPI ${fmt(s.cpi)})</span><b>${fmtN(paid)}</b></li><li><span>Organik Sıralama Bonusu</span><b>+${fmtN(org)}</b></li><li><span>Tahmini 30g Reklam Geliri</span><b>${fmt(adRev)}</b></li><li><span>Tahmini IAP Satışı (~${iapCnt.toFixed(1)} adet)</span><b>${fmt(iapRev)}</b></li><li><span>Toplam 30g Gelir / Geri Dönüş</span><b class="${rc}">${fmt(totRev)} (${roi>=0?'+':''}${Math.round(roi)}%)</b></li></ul></div>`;
+  }).join('');
+}
+range.oninput=()=>{sbtns.forEach(b=>b.classList.toggle('active',+b.dataset.b===+range.value));renderSim(+range.value);};
+sbtns.forEach(b=>b.onclick=()=>{range.value=b.dataset.b;sbtns.forEach(x=>x.classList.remove('active'));b.classList.add('active');renderSim(+range.value);});
+renderSim(2300);
+const APPS={
+  slime:{name:'Slime Pop: Squishy ASMR',dev:'Digitar Games · Bulmaca / ASMR · Ücretsiz',icon:'https://games.digitar.cloud/slime-pop/img/icon-192.webp?v=20261208c',shots:['https://games.digitar.cloud/slime-pop/img/s1.webp','https://games.digitar.cloud/slime-pop/img/s2.webp','https://games.digitar.cloud/slime-pop/img/s3.webp'],headline:'Pop, Stretch & Relax ASMR',desc:'Relax with realistic squishy slime physics, crisp ASMR sounds, and custom slime recipes.',budget:'₺130/gün · ABD, İngiltere, Kanada, Avustralya',playable:true},
+  lotto:{name:'World Lotto Ticket Book',dev:'Digitar Studios · Araçlar · Ücretsiz',icon:'https://games.digitar.cloud/world-lotto/img/icon-192.webp?v=20261208c',shots:['https://games.digitar.cloud/world-lotto/img/s1.webp','https://games.digitar.cloud/world-lotto/img/s2.webp','https://games.digitar.cloud/world-lotto/img/s3.webp'],headline:'Track Your Numbers Easily',desc:'Keep all your number tickets in one private notebook and check matches in seconds.',budget:'₺110/gün · ABD, İngiltere, Almanya, Kanada, Avustralya',playable:false},
+  car:{name:'Car Recall Check by VIN',dev:'Digitar Studios · Araçlar & Güvenlik · Ücretsiz',icon:'https://games.digitar.cloud/car-recall/img/icon-192.webp?v=20261208c',shots:['https://games.digitar.cloud/car-recall/img/s1.webp','https://games.digitar.cloud/car-recall/img/s2.webp','https://games.digitar.cloud/car-recall/img/s3.webp'],headline:'Free NHTSA VIN Scanner',desc:'Scan your 17-digit VIN or search by make and model to check NHTSA safety recalls fast.',budget:'₺85/gün · Yalnız ABD',playable:false}
+};
+const stage=document.getElementById('adStage');
+function renderAds(key){
+  const a=APPS[key];
+  const third=a.playable
+    ? `<div class="playable-box"><div style="font-size:12px;color:var(--lime);font-weight:700;letter-spacing:.08em;text-transform:uppercase">3. HTML5 Etkileşimli Oyun Reklamı (Playable)</div><div style="font-size:12.5px;color:var(--ink2);margin-top:4px">Kullanıcı reklamın içinde dokunup slime patlatır, sonra tek tıkla indirir (dene!):</div><div class="slime-canvas" id="slimeCanvas"><div class="slime-blob" id="slimeBlob"></div><div style="position:absolute;bottom:10px;left:0;right:0;font-size:12px;color:#cbd5e1">Slime'a dokun · <b id="popCnt" style="color:#c6f24e">0</b> pop</div></div><div style="font-size:12px;color:var(--mute)">Hazır dosya: <code>slime-pop-playable.zip</code> (11.8 KB)</div></div>`
+    : `<div class="card"><div style="font-size:12px;color:var(--cyan);font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px">3. Kampanya Hedef &amp; Gelir Stratejisi</div><div style="font-size:14px;font-weight:700;margin-bottom:8px">${a.name}</div><p style="font-size:13px;color:var(--ink2);margin-bottom:12px">${a.budget}</p><ul style="list-style:none;font-size:13px;color:var(--ink2);display:grid;gap:8px"><li>• <b>Google Play Arama:</b> Kullanıcı ilgili kelimeyi aradığında en üstte "Sponsorlu" çıkar.</li><li>• <b>Uygulama İçi &amp; YouTube:</b> Tam ekran kartta gerçek uygulama ekranı ve "Yükle" düğmesi görünür.</li><li>• <b>Gelir Katmanı:</b> Banner + Geçiş + Ödüllü reklam + <code>$2.99 / $4.99 / $19.99</code> reklamsız paketler.</li></ul></div>`;
+  stage.innerHTML=`<div class="gp-card"><div class="gp-label"><span>Sponsorlu · Google Play Arama</span><span>1. Görünüm</span></div><div class="gp-row"><img src="${a.icon}" alt="${a.name}"><div><div class="gp-title">${a.name}</div><div class="gp-dev">${a.dev}</div></div></div><div class="gp-desc"><b>${a.headline}</b> — ${a.desc}</div><div class="gp-shots">${a.shots.map(s=>`<img src="${s}" alt="">`).join('')}</div><span class="gp-btn">Yükle (Ücretsiz)</span></div><div><div style="text-align:center;font-size:12px;color:var(--ink2);margin-bottom:8px">2. Görünüm — YouTube / Oyun İçi Tam Ekran Reklam</div><div class="phone-frame"><div class="phone-notch"></div><div class="phone-screen"><div class="phone-top"><span class="ad-tag">Reklam · 0:15</span><span class="ad-x">✕</span></div><div class="phone-hero"><img src="${a.shots[0]}" alt=""></div><div class="phone-cta"><div class="phone-cta-top"><img src="${a.icon}" alt=""><div><b>${a.headline}</b><span>${a.name} · Ücretsiz</span></div></div><span class="phone-cta-btn">Google Play'de Yükle</span></div></div></div></div>${third}`;
+  if(a.playable){
+    let pops=0;const cv=document.getElementById('slimeCanvas'),blob=document.getElementById('slimeBlob'),cnt=document.getElementById('popCnt');
+    cv.onclick=e=>{pops++;cnt.textContent=pops;blob.style.transform=`translate(-50%,-50%) scale(${1.14+Math.random()*.1},${.86-Math.random()*.08})`;blob.style.borderRadius=`${38+Math.random()*24}% ${38+Math.random()*24}% ${38+Math.random()*24}% ${38+Math.random()*24}%`;setTimeout(()=>{blob.style.transform='translate(-50%,-50%) scale(1)';},140);const r=cv.getBoundingClientRect(),t=document.createElement('span');t.className='pop-txt';t.textContent=['POP!','SQUISH!','+10','ASMR!'][pops%4];t.style.left=(e.clientX-r.left-18)+'px';t.style.top=(e.clientY-r.top-12)+'px';cv.appendChild(t);setTimeout(()=>t.remove(),700);};
+  }
+}
+document.querySelectorAll('.ptab').forEach(b=>b.onclick=()=>{document.querySelectorAll('.ptab').forEach(x=>x.classList.remove('active'));b.classList.add('active');renderAds(b.dataset.app);});
+renderAds('slime');
+</script>
+</body>
+</html>
